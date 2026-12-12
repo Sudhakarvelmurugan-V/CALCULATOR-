@@ -1,0 +1,155 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #f3eaff, #e5d0ff);
+    font-family: "Tektur", sans-serif;
+    padding: 20px;
+}
+
+.calculator-container {
+    width: 100%;
+    max-width: 420px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.circle {
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    background: linear-gradient(135deg, #b577e4, #29123b);
+    border-radius: 50%;
+    z-index: 0;
+    box-shadow: 0  10px 30px  rgb(49, 28, 49);
+}
+
+.calculator {
+    width: 100%;
+    max-width: 340px;
+    padding: 30px 25px;
+    border-radius: 30px;
+    background: rgba(255, 255, 255, 0.85);
+    box-shadow: 0 15px 40px rgba(81, 31, 117, 0.25);
+    position: relative;
+    z-index: 1;
+    backdrop-filter: blur(10px);
+}
+
+h1 {
+    text-align: center;
+    color: #59218a;
+    margin-bottom: 25px;
+}
+
+.display {
+    min-height: 115px;
+    background: #f0e1ff;
+    border-radius: 18px;
+    padding: 18px;
+    margin-bottom: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-end;
+    overflow: hidden;
+}
+
+#expression {
+    color: #9475aa;
+    font-size: 18px;
+    min-height: 25px;
+    word-break: break-all;
+}
+
+#result {
+    color: #32104e;
+    font-size: 36px;
+    font-weight: bold;
+    word-break: break-all;
+    text-align: right;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+button {
+    min-width: 0;
+    height: 60px;
+    border: none;
+    border-radius: 16px;
+    background: #f1e5fc;
+    color: #54227d;
+    font-size: 21px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(94, 30, 131, 0.12);
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #cba5ec;
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+.special {
+    background: #d9b8f5;
+    color: #54227d;
+}
+
+.operator {
+    background: #c58aeb;
+    color: white;
+}
+
+.equal {
+    background: #7626b9;
+    color: white;
+}
+
+.equal:hover {
+    background: #5d1598;
+}
+
+.keyboard-info {
+    text-align: center;
+    color: #997bb0;
+    font-size: 11px;
+    margin-top: 20px;
+}
+
+@media (max-width: 400px) {
+    .circle {
+        width: 320px;
+        height: 320px;
+    }
+
+    .calculator {
+        padding: 25px 18px;
+    }
+
+    button {
+        height: 54px;
+        font-size: 19px;
+    }
+
+    #result {
+        font-size: 30px;
+    }
+}

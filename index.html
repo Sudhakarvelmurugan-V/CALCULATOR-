@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tektur:wght@400..900&display=swap" rel="stylesheet">
+    
+</head>
+
+<body>
+
+    <main class="calculator-container">
+
+        <div class="circle"></div>
+
+        <section class="calculator">
+
+            <h1>Calculator</h1>
+
+            <div class="display">
+                <div id="expression"></div>
+                <div id="result">0</div>
+            </div>
+
+            <div class="buttons">
+
+                <button class="special" data-action="clear">AC</button>
+                <button class="special" data-action="sign">+/-</button>
+                <button class="special" data-action="percent">%</button>
+                <button class="operator" data-value="/">÷</button>
+
+                <button data-value="7">7</button>
+                <button data-value="8">8</button>
+                <button data-value="9">9</button>
+                <button class="operator" data-value="*">×</button>
+
+                <button data-value="4">4</button>
+                <button data-value="5">5</button>
+                <button data-value="6">6</button>
+                <button class="operator" data-value="-">−</button>
+
+                <button data-value="1">1</button>
+                <button data-value="2">2</button>
+                <button data-value="3">3</button>
+                <button class="operator" data-value="+">+</button>
+
+                <button data-value="0">0</button>
+                <button data-value=".">.</button>
+                <button data-action="delete">⌫</button>
+                <button class="equal" data-action="calculate">=</button>
+
+            </div>
+
+            <p class="keyboard-info">Use your keyboard or click the buttons </p>
+
+        </section>
+
+    </main>
+
+    <script src="script.js" defer></script>
+
+</body>
+</html>
